@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>CV · Luis Alejandro Hernández Narbona</title>
+<meta name="description" content="Currículum de Luis Alejandro Hernández Narbona: Data Engineer, consultor senior BI y especialista SIG. Pipelines ETL/ELT, data warehouses en Azure y Power BI para minería y corporativos en Chile.">
+<meta property="og:title" content="CV · Luis Alejandro Hernández Narbona">
+<meta property="og:type" content="profile">
+<meta name="theme-color" content="#F3F6F9">
+<style>
+/* Idea: un CV leído como un pipeline de datos: cifras arriba, línea de tiempo con nodos, competencias como etiquetas. */
+:root{--bg:#F3F6F9;--surface:#FFFFFF;--ink:#14213D;--muted:#5B6678;--line:#D9E0E8;--accent:#0E6F8E;--accent-soft:#E2F1F6;--signal:#C8571B;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1724;--surface:#16223A;--ink:#E8EEF7;--muted:#9AA8BD;--line:#2A3A57;--accent:#5CC0DD;--accent-soft:#16384A;--signal:#F29A63;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0F1724;--surface:#16223A;--ink:#E8EEF7;--muted:#9AA8BD;--line:#2A3A57;--accent:#5CC0DD;--accent-soft:#16384A;--signal:#F29A63;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-text-size-adjust:100%}
+h1,h2,h3{text-wrap:balance;margin:0}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+<style>
+header{padding:44px 0 8px}
+.eyebrow{font-family:var(--mono);font-size:13px;color:var(--accent);letter-spacing:.02em;margin:0 0 10px}
+h1{font-size:clamp(30px,6.4vw,46px);line-height:1.1;font-weight:600;letter-spacing:-.01em}
+.role{font-size:clamp(17px,3.4vw,21px);color:var(--muted);margin:10px 0 0}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+.links a,.links span{display:inline-block;font-family:var(--mono);font-size:13px;padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);text-decoration:none}
+.links a{color:var(--accent)}
+.links a:hover{border-color:var(--accent)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:30px 0 0}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.stat b{display:block;font-size:clamp(26px,6vw,36px);line-height:1;font-weight:600;font-variant-numeric:tabular-nums}
+.stat.hot b{color:var(--signal)}
+.stat span{display:block;margin-top:8px;font-size:13px;line-height:1.35;color:var(--muted)}
+@media (max-width:560px){.stats{grid-template-columns:1fr}.stat{display:flex;align-items:baseline;gap:14px}.stat span{margin-top:0}}
+</style>
+<div class="wrap">
+<p class="eyebrow">San Fernando, Chile · remoto e híbrido</p>
+<h1>Luis Alejandro Hernández Narbona</h1>
+<p class="role">Data Engineer · Consultor Senior BI · Especialista SIG</p>
+<ul class="links">
+<li><a href="https://github.com/alerazu" rel="me noopener noreferrer">github.com/alerazu</a></li>
+<li><a href="https://www.linkedin.com/in/luis-alejandro-hernandez-narbona">linkedin.com/in/luis-alejandro-hernandez-narbona</a></li>
+<li><a href="https://macoi-data.cl">macoi-data.cl</a></li>
+<li><a class="mail" href="#perfil" data-u="amonnite" data-d="gmail.com">amonnite [at] gmail [dot] com</a></li>
+</ul>
+<div class="stats">
+<div class="stat"><b>8</b><span>años en ingeniería de datos</span></div>
+<div class="stat"><b>18+</b><span>años en datos y análisis geoespacial</span></div>
+<div class="stat hot"><b>−70%</b><span>de procesamiento manual en BHP tras automatizar la ingesta</span></div>
+</div>
+</div>
+</header>
+
+<main>
+<section>
+<style>
+section{padding:34px 0 0}
+h2{font-family:var(--mono);font-size:13px;font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);margin:0 0 14px}
+.lead{font-size:17px;line-height:1.65;max-width:68ch;margin:0}
+</style>
+<div class="wrap">
+<h2 id="perfil">Perfil</h2>
+<p class="lead">Diseño y opero pipelines ETL/ELT y data warehouses en producción sobre Azure (Data Factory, SQL Server, SSAS), con SQL y Python, para minería y corporativos (BHP, Codelco, SQM, EY). Aplico Git, testing, code review y documentación, y habilito a las áreas de negocio para usar los datos de forma autónoma. Magíster en Data Science en curso.</p>
+</div>
+</section>
+
+<section>
+<style>
+.tl{list-style:none;margin:0;padding:0 0 0 22px;border-left:2px solid var(--line)}
+.tl>li{position:relative;padding:0 0 26px 18px}
+.tl>li::before{content:"";position:absolute;left:-30px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.tl>li.now::before{background:var(--accent)}
+.tl>li.gap::before{border-color:var(--line)}
+.tl h3{font-size:18px;font-weight:600;line-height:1.3}
+.when{font-family:var(--mono);font-size:12.5px;color:var(--muted);margin:3px 0 8px}
+.tl ul{margin:0;padding-left:18px}
+.tl li li{margin:5px 0;max-width:70ch}
+.tl li li::marker{color:var(--accent)}
+.compact h3{font-size:16px}
+</style>
+<div class="wrap">
+<h2>Experiencia</h2>
+<ol class="tl">
+<li class="now"><h3>Consultor BI &amp; Data Engineer Freelance · Macoi Data</h3>
+<p class="when">Oct 2026 – hoy · San Fernando / Remoto</p>
+<ul>
+<li>Servicios independientes de ingeniería de datos, soluciones de BI en Power BI y sitios web para PYMEs.</li>
+<li>Diseño e implemento pipelines ETL, arquitecturas de datos y modelos semánticos para la toma de decisiones.</li>
+<li>Documento modelos y flujos, y versiono el código en Git para que cada entrega sea mantenible por el cliente.</li>
+<li>Uso Claude Code como herramienta de desarrollo asistido por IA para construir y probar modelos SQL, migraciones y aplicaciones de datos.</li>
+</ul></li>
+<li><h3>Consultor Power BI · BHP</h3>
+<p class="when">Jun 2025 – Jun 2026 · Rancagua</p>
+<ul>
+<li>Lideré la reportería crítica en Power BI para Minera Spence, que sustenta rutinas operativas de nivel L5 a L3 (Presidencia y Gerencias de Mina, Concentradora y Cátodos).</li>
+<li>Diseñé el modelamiento e integración de datos desde SharePoint corporativo, con mejor precisión, trazabilidad y oportunidad de los indicadores.</li>
+<li>Automaticé ingesta y transformación con Power Automate y macros VBA: −70% de tiempo de procesamiento manual.</li>
+<li>Definí el roadmap de reportería con las gerencias y medí adopción e impacto para priorizar mejoras.</li>
+<li>Documenté el modelo de datos y los indicadores para el uso autónomo de los equipos.</li>
+</ul></li>
+<li class="gap compact"><h3>Formación continua y búsqueda activa</h3>
+<p class="when">Ene 2025 – May 2025 · Remoto</p>
+<ul><li>Cursos de actualización en ingeniería de datos y analítica.</li></ul></li>
+<li><h3>Consultor Senior BI · CODELCO</h3>
+<p class="when">Mar 2024 – Ene 2025 · Santiago</p>
+<ul>
+<li>Diseñé y desplegué soluciones en Power BI para la Gerencia de Control de Gestión de Auditoría Interna, unificando SAP, SharePoint, CSV y Excel en modelos semánticos.</li>
+<li>Automaticé la extracción desde ACL hacia la capa de reportería con Power Automate, acelerando la detección de anomalías.</li>
+<li>Implementé validaciones y pruebas de calidad de datos antes de cada publicación.</li>
+</ul></li>
+<li><h3>Consultor Senior Data &amp; Analytics · EY Chile</h3>
+<p class="when">Oct 2019 – Ene 2024 · Santiago</p>
+<ul>
+<li>Garanticé continuidad y rendimiento del Data Warehouse de SQM con Azure Data Factory, SQL Server y modelos tabulares en SSAS, orquestando y monitoreando la ingesta de tablas SAP (ventas, compras, inventario).</li>
+<li>Dashboards en Power BI para Codelco: trazabilidad de material en tiempo real para faenas mineras.</li>
+<li>Matriz de evaluación técnica, arquitectura relacional y reportería para calificar proveedores en retail.</li>
+<li>Gobierno de datos (roles, permisos, trazabilidad) sobre el Data Warehouse; resolución de incidentes, reprocesos y desviaciones de calidad.</li>
+</ul></li>
+<li class="compact"><h3>Consultor Senior Data &amp; Analytics · MetricArts</h3>
+<p class="when">Ene 2019 – Sep 2019 · Santiago</p>
+<ul>
+<li>SIG que segmenta por grupo socioeconómico a los clientes de Coca-Cola Embonor y Vivo Corp, para optimizar la gestión territorial y las ventas.</li>
+<li>Revisiones de código y modelos del equipo; estándares de versionamiento, pruebas y documentación.</li>
+</ul></li>
+<li class="compact"><h3>Analista de Datos / GIS · Xbrain (ex Georesearch)</h3>
+<p class="when">Jul 2016 – Dic 2018 · Santiago</p>
+<ul>
+<li>Mantención y mejora de bases de datos corporativas; ETL en Pentaho para limpiar, estandarizar y geocodificar datasets, con APIs geoespaciales (Google Maps, HERE).</li>
+</ul></li>
+<li class="compact"><h3>Líder Técnico GIS · Digimapas Chile</h3>
+<p class="when">Mar 2008 – Jul 2015 · Santiago</p>
+<ul>
+<li>Proyectos estratégicos con automatización de flujos geoespaciales en ArcGIS (ModelBuilder); control de calidad de modelos digitales de terreno; resolución de incidentes y reprocesos.</li>
+</ul></li>
+</ol>
+</div>
+</section>
+
+<section>
+<style>
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px}
+.proj h3{font-size:18px;font-weight:600}
+.proj p{margin:8px 0 12px;max-width:68ch}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.tags li{font-family:var(--mono);font-size:12px;padding:3px 9px;border-radius:999px;background:var(--accent-soft);color:var(--ink)}
+.proj a{display:inline-block;margin-top:14px;font-family:var(--mono);font-size:13px}
+</style>
+<div class="wrap">
+<h2>Proyecto</h2>
+<article class="proj">
+<h3>Cotizador-web-SQL</h3>
+<p>Modelo de datos de una app de cotizaciones, versionado como migraciones numeradas en Supabase (PostgreSQL). Incluye perfiles con prueba de 15 días, historial con numeración correlativa por usuario, clientes y seguridad a nivel de fila. Pruebas automáticas contra un Postgres local.</p>
+<ul class="tags"><li>PostgreSQL</li><li>Supabase</li><li>RLS</li><li>Migraciones</li><li>Testing</li></ul>
+<a href="https://github.com/alerazu/Cotizador-web-SQL">Ver en GitHub →</a>
+</article>
+</div>
+</section>
+
+<section>
+<style>
+.groups{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media (max-width:600px){.groups{grid-template-columns:1fr}}
+.group{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.group h3{font-size:13px;font-family:var(--mono);font-weight:500;color:var(--muted);margin:0 0 10px}
+</style>
+<div class="wrap">
+<h2>Competencias</h2>
+<div class="groups">
+<div class="group"><h3>Ingeniería de datos y ETL/ELT</h3><ul class="tags"><li>Azure Data Factory</li><li>SSIS</li><li>Power Automate</li><li>Pentaho</li><li>Tablas SAP</li></ul></div>
+<div class="group"><h3>Data warehouse y modelado</h3><ul class="tags"><li>Modelado dimensional</li><li>SQL Server</li><li>SSAS</li><li>PostgreSQL</li><li>Databricks (cursos)</li></ul></div>
+<div class="group"><h3>BI y analítica</h3><ul class="tags"><li>Power BI</li><li>DAX</li><li>Power Query</li><li>RLS</li><li>Looker</li></ul></div>
+<div class="group"><h3>Lenguajes y prácticas</h3><ul class="tags"><li>SQL</li><li>Python</li><li>VBA</li><li>Git / GitHub</li><li>Testing</li><li>Code review</li><li>Despliegues</li><li>Gobierno y trazabilidad</li><li>Claude Code</li></ul></div>
+<div class="group"><h3>Geoespacial y GIS</h3><ul class="tags"><li>ArcGIS</li><li>ModelBuilder</li><li>QGIS</li><li>Geocodificación con APIs</li><li>AutoCAD Civil 3D</li><li>PLS-CADD</li></ul></div>
+<div class="group"><h3>Negocio</h3><ul class="tags"><li>Comunicación con gerencias</li><li>Roadmap de datos</li><li>Adopción e impacto</li></ul></div>
+</div>
+</div>
+</section>
+
+<section>
+<style>
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:600px){.edu{grid-template-columns:1fr}}
+.edu ul{margin:0;padding-left:18px}
+.edu li{margin:6px 0}
+.edu li::marker{color:var(--accent)}
+.edu .group h3{margin-bottom:6px}
+</style>
+<div class="wrap">
+<h2>Formación</h2>
+<div class="edu">
+<div class="group"><h3>Estudios</h3><ul>
+<li>Magíster en Data Science, Universidad Autónoma de Chile (2026, en curso)</li>
+<li>Licenciatura en Ciencias Cartográficas, UTEM (2012)</li>
+<li>Diplomado en Geo-estadística, UTEM (2012)</li></ul></div>
+<div class="group"><h3>Certificaciones y cursos</h3><ul>
+<li>EY Analytics – Data Integration, Bronze Learning (2023)</li>
+<li>Power BI: preparación examen DA-100 y Master Class de modelado y DAX (Udemy, 2020)</li>
+<li>Python &amp; Data Science (DataCamp); Intro to SQL/SSIS (Udemy)</li></ul></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<style>
+footer{padding:36px 0 48px}
+footer p{margin:0;font-family:var(--mono);font-size:12.5px;color:var(--muted)}
+</style>
+<div class="wrap"><p>Idiomas: español nativo · inglés intermedio</p><p><a href="/">← alerazu.github.io</a></p></div>
+</footer>
+<script>
+(function(){var l=document.querySelectorAll("a.mail"),i,a,m;for(i=0;i<l.length;i++){a=l[i];m=a.getAttribute("data-u")+"@"+a.getAttribute("data-d");a.setAttribute("href","mailto:"+m);a.textContent=m;}})();
+</script>
+</body>
+</html>
